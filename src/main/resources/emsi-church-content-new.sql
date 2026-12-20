@@ -12,10 +12,12 @@ INSERT INTO PUBLIC.CHURCH_HIERARCHY(PARENT_ENTITY_ID, CHURCH_ORG_ID, CHURCH_ID) 
 INSERT INTO PUBLIC.CHURCH_HIERARCHY(PARENT_ENTITY_ID, CHURCH_ORG_ID, CHURCH_ID) VALUES(16, 17, NULL);
 
 
+
 update church_hierarchy
 	set parent_entity_id = 17
 	where parent_entity_id = 16
 	and church_id is not null;
+
 
 update church set address='733 47th Street, Brooklyn, NY 11220, USA', latitude =  40.643776, longitude = -74.003064 where church_path = 'brooklyn';
 update church set address='248 Grand Street, New York, NY 10002, USA', latitude = 40.71841, longitude = -73.994011 where church_path = 'chinatown';
@@ -16398,3 +16400,205 @@ INSERT INTO PUBLIC.CHURCH_CONTENT(CHURCH_ID, PAGE_ID, LOCALE, TITLE, BODY) VALUE
 ');
 
 -----------------------end Barcelona-arc de Triomf
+
+---------- Vienna  New church December 2026 vienna ---------
+
+INSERT INTO CHURCH(CHURCH_ID, CHURCH_PATH, ENABLED, SORT_ORDER, VERSION) VALUES(67, 'vienna', 1, 11, 0);
+INSERT INTO PUBLIC.CHURCH_DETAIL(CHURCH_ID, LOCALE, KEY, VALUE) VALUES(67, 'en', 'menu_name', 'CEC in Vienna');
+INSERT INTO PUBLIC.CHURCH_DETAIL(CHURCH_ID, LOCALE, KEY, VALUE) VALUES(67, 'zh', 'menu_name', '維也納基督教生命堂');
+INSERT INTO PUBLIC.CHURCH_HIERARCHY(PARENT_ENTITY_ID, CHURCH_ORG_ID, CHURCH_ID) VALUES(19, NULL, 67);
+update church set address='Franzensgasse 25/14, 1050 Wien, Austria', latitude = 48.196173, longitude = 16.358571 where church_path = 'vienna';
+
+INSERT INTO PUBLIC.CHURCH_CONTENT(CHURCH_ID, PAGE_ID, LOCALE, TITLE, BODY) VALUES(67, 'intro', 'en', 'CEC in Vienna  - Brief History', '<style type="text/css">.contact-content {font-family: Arial,helvetica,sans-serif;}
+.contact-content td {font-size: small; padding: 2px; 3px;}
+td.label {font-weight: bold; width: 1%; white-space: nowrap;}
+p span.label {font-weight: bold;}
+.main-content {font-family: Arial, MingLiU, Helvetica, san-serif; font-size: 13px; color: #333;}
+.borderless-table {border-width: 0px;}
+</style>
+<div class="contact-content">
+<div style="color: #000000; font-size: small">
+<table cellpadding="0px" cellspacing="0px">
+	<tbody class="borderless-table">
+		<tr>
+			<td class="label">Pastor: </td>
+			<td>Rev. Minhui Xie</td>
+		</tr>
+
+	</tbody>
+</table>
+
+<div style="margin-left: 20px">
+	<table cellpadding="1px" cellspacing="0px">
+		<tbody class="borderless-table">
+			<tr>
+				<td class="label"><img height="16" src="/emsiweb/images/emsi/icon_googlemap.gif" width="16" /></td>
+				<td class="label">Address:</td>
+				<td>Franzensgasse 25/14, 1050 Wien, Austria</td>
+			</tr>
+			<tr>
+				<td class="label"><img height="16" src="/emsiweb/images/emsi/icon_phone.gif" width="16" /></td>
+				<td class="label">Tel#:</td>
+				<td>0036-30-728-8888</td>
+			</tr>
+			<tr>
+				<td class="label"><img height="16" src="/emsiweb/images/emsi/icon_phone.gif" width="16" /></td>
+				<td class="label">WeChat ID:</td>
+				<td> 83834284</td>
+			</tr>
+			<tr>
+				<td><img height="16" src="/emsiweb/images/emsi/icon_email.gif" width="16" /></td>
+				<td class="label">Email:</td>
+				<td>hqxxmh@gmail.com</td>
+			</tr>
+		</tbody>
+	</table>
+</div>
+</div>
+
+<hr align="center" size="1" width="100%" /></div>
+
+<div class="main-content">
+	<p><span class="label">Established Date: Nov 28, 2025</span></p>
+<p>
+</p>
+</div>
+');
+
+
+
+INSERT INTO PUBLIC.CHURCH_CONTENT(CHURCH_ID, PAGE_ID, LOCALE, TITLE, BODY) VALUES(67, 'intro', 'zh', '維也納基督教生命堂 - 教會簡介', '<style type="text/css">.contact-content {font-family: Arial,helvetica,sans-serif,新細明體 ;}
+.contact-content td {font-size: 14px; padding: 2px; 3px;}
+td.label {font-weight: bold; width: 1%; white-space: nowrap;}
+p span.label {font-weight: bold;}
+.main-content {font-family: Arial, MingLiU, Helvetica, san-serif, 新細明體; font-size: 13px; color: #333;}
+.borderless-table {border-width: 0px;}
+</style>
+<div class="contact-content">
+<div style="color: #000000; font-size: small">
+<table cellpadding="0" cellspacing="0">
+	<tbody class="borderless-table">
+			<tr>
+				<td class="label">牧師: </td>
+				<td>謝敏惠 牧師</td>
+			</tr>
+	</tbody>
+</table>
+&nbsp;
+
+<div style="margin-left: 20px">
+	<table cellpadding="1" cellspacing="0">
+		<tbody class="borderless-table">
+			<tr>
+				<td class="label"><img height="16" src="/emsiweb/images/emsi/icon_googlemap.gif" width="16" /></td>
+				<td class="label">地址:</td>
+				<td>Franzensgasse 25/14, 1050 Wien, Austria</td>
+			<tr>
+				<td class="label"><img height="16" src="/emsiweb/images/emsi/icon_phone.gif" width="16" /></td>
+				<td class="label">電話:</td>
+				<td>0036-30-728-8888</td>
+			</tr>
+			<tr>
+				<td class="label"><img height="16" src="/emsiweb/images/emsi/icon_phone.gif" width="16" /></td>
+				<td class="label">微信號::</td>
+				<td> 83834284</td>
+			</tr>
+			<tr>
+				<td><img height="16" src="/emsiweb/images/emsi/icon_email.gif" width="16" /></td>
+				<td class="label">電郵:</td>
+				<td>hqxxmh@gmail.com</td>
+			</tr>
+		</tbody>
+	</table>
+</div>
+</div>
+
+<hr align="center" size="1" width="100%" /></div>
+
+<div class="main-content">
+<p>
+<b>成立日期:</b> 2025年 11月 28日
+</p>
+<p>
+<span class=\"label\">簡史: </span>
+</p>
+<p>
+</p>
+</div>');
+
+INSERT INTO PUBLIC.CHURCH_CONTENT(CHURCH_ID, PAGE_ID, LOCALE, TITLE, BODY) VALUES(67, 'contactus', 'en', 'CEC in Vienna - Contact Us',
+
+'<style>
+.indentation {margin:20px;}
+</style>
+<p>
+<b>Evangelist: </b>Ev. Saite Ye
+</p>
+<p>
+<b>Address: </b>Franzensgasse 25/14, 1050 Wien, Austria
+</p>
+<p>
+<b>Tel #: </b>0036-30-728-8888
+</p>
+<p>
+<b>WeChat ID: </b> 83834284
+</p>
+<p>
+<b>Email: </b> hqxxmh@gmail.com
+</p>
+<p>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10638.21897034363!2d16.348314251762073!3d48.19592983999389!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476d07866b4d7281%3A0x666906f7dc6a1055!2sFranzensgasse%2025%2F14%2C%201050%20Wien%2C%20Austria!5e0!3m2!1sen!2sus!4v1797391652084!5m2!1sen!2sus" width="640" height="480" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+');
+
+INSERT INTO PUBLIC.CHURCH_CONTENT(CHURCH_ID, PAGE_ID, LOCALE, TITLE, BODY) VALUES(67, 'contactus', 'zh', '維也納基督教生命堂  - 連絡我們',
+
+'
+<p>
+<b>牧師: </b>  謝敏惠 牧師
+</p>
+<p>
+<b>地址: </b>Franzensgasse 25/14, 1050 Wien, Austria
+</p>
+<p>
+<b>電話: </b>0036-30-728-8888
+</p>
+<p>
+<b>微信號: </b> 83834284
+</p>
+<p>
+<b>電郵: </b>hqxxmh@gmail.com
+</p>
+<p>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10638.21897034363!2d16.348314251762073!3d48.19592983999389!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476d07866b4d7281%3A0x666906f7dc6a1055!2sFranzensgasse%2025%2F14%2C%201050%20Wien%2C%20Austria!5e0!3m2!1sen!2sus!4v1797391652084!5m2!1sen!2sus" width="640" height="480" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</p>
+');
+
+INSERT INTO PUBLIC.CHURCH_CONTENT(CHURCH_ID, PAGE_ID, LOCALE, TITLE, BODY) VALUES(67, 'schedule', 'en', 'CEC in Vienna - Church Services Schedule',
+'<table border="1" cellpadding="1" cellspacing="1" style="width: 500px;">
+	<tbody>
+		<tr>
+			<td>Sunday Worship Service</br>主日崇拜</td>
+			<td>Friday </br>星期五 </td>
+			<td>14:00 - 16:30</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>&nbsp;</p>
+');
+INSERT INTO PUBLIC.CHURCH_CONTENT(CHURCH_ID, PAGE_ID, LOCALE, TITLE, BODY) VALUES(67, 'schedule', 'zh', '維也納基督教生命堂  - 聚會日程', '<table border="1" cellpadding="1" cellspacing="1" style="width: 500px;">
+	<tbody>
+		<tr>
+			<td>Sunday Worship Service</br>主日崇拜</td>
+			<td>Friday </br>星期五 </td>
+			<td>14:00 - 16:30</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>&nbsp;</p>
+');
+
+-----------------------end Vienna
+
